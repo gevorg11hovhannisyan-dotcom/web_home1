@@ -5,38 +5,11 @@
     font-family: 'Poppins', sans-serif;
 }
 
-.theme-teal {
-    --logo-color: #ff621f;
-    --dot-color: #21b6cf;
-    --air-color: #21b6cf;
-    --btn-bg: #ff621f;
-    --btn-shadow: rgba(255, 98, 31, 0.35);
-}
-
-.theme-red {
-    --logo-color: #d9141e;
-    --dot-color: #cccccc;
-    --air-color: #cccccc;
-    --btn-bg: #d9141e;
-    --btn-shadow: rgba(217, 20, 30, 0.35);
-}
-
-.theme-blue {
-    --logo-color: #2b75b8;
-    --dot-color: #f05136;
-    --air-color: #f05136;
-    --btn-bg: #2b75b8;
-    --btn-shadow: rgba(43, 117, 184, 0.35);
-}
-
 body {
     background-color: #f6f6f6;
-    color: #111111;
+    color: #111;
     min-height: 100vh;
     padding: 35px 70px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
 }
 
 header {
@@ -49,61 +22,41 @@ header {
     font-size: 32px;
     font-weight: 800;
     text-decoration: none;
-    color: var(--logo-color);
-    letter-spacing: -1px;
-}
-
-.logo span {
-    color: var(--dot-color);
 }
 
 nav {
     display: flex;
-    gap: 40px;
+    gap: 35px;
 }
 
 nav a {
     text-decoration: none;
-    color: #333333;
+    color: #333;
     font-size: 16px;
-    font-weight: 500;
-    transition: 0.2s;
-}
-
-nav a:hover {
-    color: var(--logo-color);
 }
 
 .search-box {
     display: flex;
     align-items: center;
-    border: 1px solid #d4d4d4;
+    border: 1px solid #ccc;
     border-radius: 30px;
     padding: 8px 18px;
-    width: 280px;
-    background: transparent;
+    width: 260px;
 }
 
 .search-box input {
     border: none;
     outline: none;
-    background: transparent;
+    background: none;
     width: 100%;
     font-size: 14px;
-    color: #333;
-}
-
-.search-box svg {
-    color: #444;
-    cursor: pointer;
 }
 
 main {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin: auto 0;
-    padding: 20px 0;
+    margin-top: 60px;
 }
 
 .hero-text {
@@ -111,98 +64,120 @@ main {
 }
 
 .hero-text h1 {
-    font-size: 74px;
+    font-size: 72px;
     font-weight: 800;
-    line-height: 1.08;
+    line-height: 1.1;
     margin-bottom: 20px;
-}
-
-.hero-text h1 span {
-    color: var(--air-color);
 }
 
 .hero-text p {
     font-size: 14px;
-    color: #555555;
+    color: #555;
     line-height: 1.6;
-    margin-bottom: 32px;
+    margin-bottom: 30px;
 }
 
 .btn {
     display: inline-block;
-    background-color: var(--btn-bg);
-    color: #ffffff;
+    color: #fff;
     text-decoration: none;
-    padding: 14px 48px;
+    padding: 14px 45px;
     border-radius: 30px;
     font-size: 18px;
-    font-weight: 500;
-    box-shadow: 0 8px 20px var(--btn-shadow);
-    transition: transform 0.2s;
-}
-
-.btn:hover {
-    transform: translateY(-2px);
-}
-
-.hero-image {
-    flex: 1;
-    min-width: 280px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
 }
 
 .hero-image img {
-    max-width: 600px;
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-    filter: drop-shadow(0 25px 25px rgba(0, 0, 0, 0.15));
+    width: 550px;
+    max-width: 100%;
+    filter: drop-shadow(0 20px 20px rgba(0, 0, 0, 0.15));
 }
 
 .side-nav {
     display: flex;
     flex-direction: column;
-    gap: 28px;
+    gap: 25px;
 }
 
 .thumb {
-    width: 68px;
-    height: 68px;
+    width: 65px;
+    height: 65px;
     border-radius: 50%;
-    border: 1px solid #dcdcdc;
-    background-color: #ffffff;
+    border: 1px solid #ddd;
+    background-color: #fff;
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 8px;
-    transition: 0.25s;
 }
 
 .thumb img {
     width: 100%;
-    height: auto;
-    object-fit: contain;
 }
 
-.thumb:hover,
-.thumb.active {
-    border: 2px solid var(--btn-bg);
-    transform: scale(1.08);
+/* 1-ին էջի գույները (Teal) */
+.theme-teal .logo,
+.theme-teal nav a:hover {
+    color: #ff621f;
 }
 
+.theme-teal .logo span,
+.theme-teal h1 span {
+    color: #21b6cf;
+}
+
+.theme-teal .btn {
+    background-color: #ff621f;
+}
+
+.theme-teal .thumb.active,
+.theme-teal .thumb:hover {
+    border: 2px solid #ff621f;
+}
+
+/* 2-րդ էջի գույները (Red) */
+.theme-red .logo,
+.theme-red nav a:hover {
+    color: #d9141e;
+}
+
+.theme-red .logo span,
+.theme-red h1 span {
+    color: #cccccc;
+}
+
+.theme-red .btn {
+    background-color: #d9141e;
+}
+
+.theme-red .thumb.active,
+.theme-red .thumb:hover {
+    border: 2px solid #d9141e;
+}
+
+/* 3-րդ էջի գույները (Blue) */
+.theme-blue .logo,
+.theme-blue nav a:hover {
+    color: #2b75b8;
+}
+
+.theme-blue .logo span,
+.theme-blue h1 span {
+    color: #f05136;
+}
+
+.theme-blue .btn {
+    background-color: #2b75b8;
+}
+
+.theme-blue .thumb.active,
+.theme-blue .thumb:hover {
+    border: 2px solid #2b75b8;
+}
+
+/* 150% zoom-ի համար */
 @media (max-width: 1150px) {
     body {
         padding: 25px 35px;
-    }
-
-    main {
-        gap: 20px;
-    }
-
-    .hero-text {
-        max-width: 300px;
     }
 
     .hero-text h1 {
@@ -211,38 +186,5 @@ main {
 
     .hero-image img {
         width: 360px;
-        max-width: 100%;
-    }
-
-    nav {
-        gap: 20px;
-    }
-
-    .search-box {
-        width: 200px;
-    }
-}
-
-@media (max-width: 850px) {
-    main {
-        flex-wrap: wrap;
-        justify-content: center;
-        text-align: center;
-    }
-
-    .hero-image {
-        width: 100%;
-        order: -1;
-    }
-
-    .hero-image img {
-        width: 320px;
-    }
-
-    .side-nav {
-        flex-direction: row;
-        width: 100%;
-        justify-content: center;
-        margin-top: 20px;
     }
 }

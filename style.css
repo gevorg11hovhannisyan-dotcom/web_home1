@@ -28,7 +28,6 @@ header {
 header nav {
     display: flex;
     gap: 35px;
-    gap: 35px;
 }
 
 header nav a {
@@ -46,12 +45,10 @@ header nav a {
     border-radius: 30px;
     padding: 8px 18px;
     width: 260px;
-    width: 260px;
 }
 
 .search-box input {
     border: none;
-    outline: none;
     background: none;
     background: none;
     width: 100%;
@@ -62,7 +59,6 @@ main {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-top: 60px;
     margin-top: 60px;
 }
 
@@ -82,18 +78,14 @@ main {
 .hero-text p {
     font-size: 14px;
     color: #555;
-    color: #555;
     line-height: 1.6;
-    margin-bottom: 30px;
     margin-bottom: 30px;
 }
 
 .btn {
     display: inline-block;
     color: #fff;
-    color: #fff;
     text-decoration: none;
-    padding: 14px 45px;
     padding: 14px 45px;
     border-radius: 30px;
     font-size: 18px;
@@ -103,15 +95,11 @@ main {
     width: 550px;
     max-width: 100%;
     filter: drop-shadow(0 20px 20px rgba(0, 0, 0, 0.15));
-    width: 550px;
-    max-width: 100%;
-    filter: drop-shadow(0 20px 20px rgba(0, 0, 0, 0.15));
 }
 
 .side-nav {
     display: flex;
     flex-direction: column;
-    gap: 25px;
     gap: 25px;
 }
 
@@ -122,13 +110,6 @@ main {
     height: 65px;
     border-radius: 50%;
     border: 1px solid #ddd;
-    background-color: #fff;
-    border: 1px solid #ddd;
-    background-color: #fff;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 8px;
 }
 
 .thumb img {

@@ -111,7 +111,7 @@ body {
     object-fit: contain;
 }
 
-/* Media (Պլանշետ և Հեռախոս) */
+
 @media (max-width: 900px) {
     .main {
         flex-direction: column;

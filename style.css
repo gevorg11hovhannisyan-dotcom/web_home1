@@ -8,6 +8,7 @@
 body {
     background-color: #f6f6f6;
     color: #111;
+    color: #111;
     min-height: 100vh;
     padding: 35px 70px;
 }
@@ -27,10 +28,12 @@ header {
 header nav {
     display: flex;
     gap: 35px;
+    gap: 35px;
 }
 
 header nav a {
     text-decoration: none;
+    color: #333;
     color: #333;
     font-size: 16px;
 }
@@ -39,14 +42,17 @@ header nav a {
     display: flex;
     align-items: center;
     border: 1px solid #ccc;
+    border: 1px solid #ccc;
     border-radius: 30px;
     padding: 8px 18px;
+    width: 260px;
     width: 260px;
 }
 
 .search-box input {
     border: none;
     outline: none;
+    background: none;
     background: none;
     width: 100%;
     font-size: 14px;
@@ -57,6 +63,7 @@ main {
     align-items: center;
     justify-content: space-between;
     margin-top: 60px;
+    margin-top: 60px;
 }
 
 .hero-text {
@@ -65,7 +72,9 @@ main {
 
 .hero-text h1 {
     font-size: 72px;
+    font-size: 72px;
     font-weight: 800;
+    line-height: 1.1;
     line-height: 1.1;
     margin-bottom: 20px;
 }
@@ -73,14 +82,18 @@ main {
 .hero-text p {
     font-size: 14px;
     color: #555;
+    color: #555;
     line-height: 1.6;
+    margin-bottom: 30px;
     margin-bottom: 30px;
 }
 
 .btn {
     display: inline-block;
     color: #fff;
+    color: #fff;
     text-decoration: none;
+    padding: 14px 45px;
     padding: 14px 45px;
     border-radius: 30px;
     font-size: 18px;
@@ -90,18 +103,26 @@ main {
     width: 550px;
     max-width: 100%;
     filter: drop-shadow(0 20px 20px rgba(0, 0, 0, 0.15));
+    width: 550px;
+    max-width: 100%;
+    filter: drop-shadow(0 20px 20px rgba(0, 0, 0, 0.15));
 }
 
 .side-nav {
     display: flex;
     flex-direction: column;
     gap: 25px;
+    gap: 25px;
 }
 
 .thumb {
     width: 65px;
     height: 65px;
+    width: 65px;
+    height: 65px;
     border-radius: 50%;
+    border: 1px solid #ddd;
+    background-color: #fff;
     border: 1px solid #ddd;
     background-color: #fff;
     display: flex;
@@ -171,6 +192,7 @@ main {
     border: 2px solid #2b75b8;
 }
 
+/* 150% zoom-ի համար */
 @media (max-width: 1150px) {
     body {
         padding: 25px 35px;

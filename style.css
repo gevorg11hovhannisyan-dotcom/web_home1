@@ -7,50 +7,48 @@
 
 body {
     background-color: #f6f6f6;
-    color: #111;
-    padding: 35px 70px;
+    padding: 30px 60px;
 }
 
-header {
+.header {
     display: flex;
-    align-items: center;
     justify-content: space-between;
+    align-items: center;
 }
 
 .logo {
-    font-size: 32px;
-    font-weight: 800;
-    text-decoration: none;
+    font-size: 28px;
+    font-weight: 700;
 }
 
-header nav {
+.menu {
     display: flex;
-    gap: 35px;
+    gap: 30px;
 }
 
-header nav a {
+.menu a {
     text-decoration: none;
     color: #333;
-    font-size: 16px;
+    font-size: 15px;
 }
 
 .search {
     display: flex;
     align-items: center;
     border: 1px solid #ccc;
-    border-radius: 30px;
-    padding: 8px 18px;
-    width: 250px;
+    border-radius: 25px;
+    padding: 8px 15px;
+    width: 230px;
 }
 
 .search input {
     border: none;
     outline: none;
-    background: none;
+    background: transparent;
     width: 100%;
 }
 
-main {
+.main {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -58,123 +56,93 @@ main {
 }
 
 .text {
-    width: 380px;
+    max-width: 400px;
 }
 
-h1 {
-    font-size: 70px;
-    font-weight: 800;
+.text h1 {
+    font-size: 65px;
     line-height: 1.1;
     margin-bottom: 20px;
+    color: #111;
 }
 
-p {
+.text p {
     font-size: 14px;
     color: #555;
-    line-height: 1.6;
+    line-height: 1.5;
     margin-bottom: 30px;
 }
 
 .btn {
-    display: inline-block;
-    color: #fff;
-    text-decoration: none;
+    border: none;
+    color: white;
     padding: 14px 45px;
     border-radius: 30px;
-    font-size: 18px;
+    font-size: 15px;
+    cursor: pointer;
 }
 
-.shoe {
-    width: 520px;
+.shoe img {
+    width: 500px;
+    max-width: 100%;
 }
 
-.side-nav {
+.circles {
     display: flex;
     flex-direction: column;
-    gap: 25px;
+    gap: 20px;
 }
 
-.side-nav a {
+.circles a {
     width: 65px;
     height: 65px;
     border-radius: 50%;
     border: 1px solid #ddd;
-    background-color: #fff;
+    background: white;
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     padding: 8px;
 }
 
-.side-nav img {
+.circles img {
     width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
-/* Teal */
-.teal .logo {
-    color: #ff621f;
+/* Media (Պլանշետ և Հեռախոս) */
+@media (max-width: 900px) {
+    .main {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .circles {
+        flex-direction: row;
+    }
 }
 
-.teal .logo span,
-.teal h1 span {
-    color: #21b6cf;
-}
-
-.teal .btn {
-    background-color: #ff621f;
-}
-
-.teal .side-nav .active {
-    border: 2px solid #ff621f;
-}
-
-/* Red */
-.red .logo {
-    color: #d9141e;
-}
-
-.red .logo span,
-.red h1 span {
-    color: #cccccc;
-}
-
-.red .btn {
-    background-color: #d9141e;
-}
-
-.red .side-nav .active {
-    border: 2px solid #d9141e;
-}
-
-/* Blue */
-.blue .logo {
-    color: #2b75b8;
-}
-
-.blue .logo span,
-.blue h1 span {
-    color: #f05136;
-}
-
-.blue .btn {
-    background-color: #2b75b8;
-}
-
-.blue .side-nav .active {
-    border: 2px solid #2b75b8;
-}
-
-/* 150% zoom */
-@media (max-width: 1150px) {
+@media (max-width: 600px) {
     body {
-        padding: 25px 35px;
+        padding: 20px;
     }
 
-    h1 {
-        font-size: 48px;
+    .header {
+        flex-direction: column;
+        gap: 15px;
     }
 
-    .shoe {
-        width: 350px;
+    .menu {
+        gap: 15px;
+    }
+
+    .text h1 {
+        font-size: 42px;
+    }
+
+    .shoe img {
+        width: 300px;
     }
 }
